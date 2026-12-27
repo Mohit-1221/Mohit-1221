@@ -1,7 +1,9 @@
 # Hey 👋, I'm Mohit Sahu
 
-[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohit1221)
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mohit-1221)
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohit-sahu-766735205)
+[![Linktree](https://img.shields.io/badge/LINKTREE-43E55E?style=for-the-badge&logo=linktree&logoColor=white)](https://linktr.ee/dead_counter_?utm_source=linktree_profile_share&ltsid=d97509d1-c08f-4a02-806b-48b77034f951)
+
 
 ## Glad to see you here!
 
